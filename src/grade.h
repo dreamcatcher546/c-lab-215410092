@@ -31,6 +31,9 @@ void bubble_sort(int a[], int n);
 /* 加分題 B5:排序並計算交換次數 */
 void bubble_sort_count(int a[], int n, int *swaps);
 
+/* 加分題 B7:提早結束排序並計算輪數與交換次數 */
+void bubble_sort_early(int a[], int n, int *passes, int *swaps);
+
 /* 加分題 B1:開根號乘以十 */
 int curve(int score);
 

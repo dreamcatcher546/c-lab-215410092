@@ -109,6 +109,27 @@ void bubble_sort_count(int a[], int n, int *swaps)
     }
 }
 
+/* ===== 加分題 B7:提早結束排序 ===== */
+void bubble_sort_early(int a[], int n, int *passes, int *swaps)
+{
+    *passes = 0;
+    *swaps = 0;
+    for (int i = 0; i < n - 1; i++) {
+        int swapped = 0;
+        (*passes)++;
+        for (int j = 0; j < n - 1 - i; j++) {
+            if (a[j] > a[j + 1]) {
+                swap(&a[j], &a[j + 1]);
+                (*swaps)++;
+                swapped = 1;
+            }
+        }
+        if (!swapped) {
+            break;
+        }
+    }
+}
+
 /* ===== 加分題 B1:開根號乘以十 ===== */
 int curve(int score)
 {
