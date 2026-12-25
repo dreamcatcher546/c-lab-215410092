@@ -95,6 +95,20 @@ void bubble_sort(int a[], int n)
     }
 }
 
+/* ===== 加分題 B5:排序並計算交換次數 ===== */
+void bubble_sort_count(int a[], int n, int *swaps)
+{
+    *swaps = 0;
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - 1 - i; j++) {
+            if (a[j] > a[j + 1]) {
+                swap(&a[j], &a[j + 1]);
+                (*swaps)++;
+            }
+        }
+    }
+}
+
 /* ===== 加分題 B1:開根號乘以十 ===== */
 int curve(int score)
 {
