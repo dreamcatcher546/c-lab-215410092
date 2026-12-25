@@ -53,6 +53,7 @@ int count_pass(int a[], int n)
 
 void min_max(int a[], int n, int *min, int *max)
 {
+    /* 透過指標將最小值與最大值寫回呼叫端。 */
     *min = *max = a[0];
     for (int i = 1; i < n; i++) {
         if (a[i] < *min) {
